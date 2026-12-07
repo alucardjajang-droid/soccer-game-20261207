@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Derby Senja — Sunset Soccer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #060c1e; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+    color: #f5e9c8;
+  }
+  h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: 2px; }
+  h1 span { color: #ffd94d; }
+  p.tag { margin: 0 0 14px; color: #c9b98a; font-size: 14px; }
+  canvas {
+    width: 960px;
+    height: 600px;
+    max-width: 96vw;
+    border: 3px solid #ffd94d;
+    border-radius: 6px;
+    background: #0a2e1a;
+    cursor: crosshair;
+  }
+  p.help { margin: 12px 0 0; font-size: 13px; color: #9db4d6; text-align: center; }
+  #status { margin: 6px 0 0; font-size: 12px; color: #ff9d5c; min-height: 16px; }
+</style>
+</head>
+<body>
+<h1>DERBY <span>SENJA</span></h1>
+<p class="tag">Laga malam di bawah lampu stadion — 90 detik, gol terbanyak menang.</p>
+<canvas id="pitch" width="960" height="600"></canvas>
+<p class="help">WASD / Panah bergerak &middot; Spasi menendang &middot; Shift lari cepat &middot; Q ganti pemain &middot; Mouse: klik arah tujuan &middot; R restart</p>
+<p id="status"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
